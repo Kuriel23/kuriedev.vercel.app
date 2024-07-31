@@ -1,0 +1,111 @@
+export const projects = [
+	{
+		title: "Império Network",
+		description:
+			'Usando o Prismic como um "CMS" este é um protótipo que quis avançar e tornar real para o meu próprio site de notícias, sendo um site de notícias gaming com algumas análises e avisos de jogos grátis, ainda em constante evolução.',
+		image: "https://i.imgur.com/c2dCbR7.jpeg",
+		url: "https://imperionetwork.me",
+		type: "Website",
+		deprecated: false,
+	},
+	{
+		title: "Calculadora fácil de proporção de tela",
+		description:
+			"Um dos meus primeiros projetos que permanece inteiramente online até hoje, uma calculadora de aspect ratio feita apenas para fins de se eu poderia restaurar um site inteiro ou ainda estaria fraco nessa habilidade, além disso um sonho de um amigo ter uma calculadora sempre á mão para ocasiões sobre resoluções e aspect ratio.",
+		image: "https://i.imgur.com/b33rK6U.png",
+		url: "https://aspect-ratio-calculadora.glitch.me",
+		type: "Website",
+		deprecated: false,
+	},
+	{
+		title: "Monstro Colectivo",
+		description:
+			"Desenvolvido com WordPress e Elementor. Agora, o mesmo conta com um sistema de internacionalização entre PT-PT ou EN-US, um design novo e vários novos sistemas de forma dinâmica, já que o website antigo não usava um CMS e era feito em SquareSpace.",
+		image: "https://i.imgur.com/HLZQU8N.jpeg",
+		url: "https://monstrocolectivo.com",
+		type: "Website",
+		deprecated: true,
+	},
+	{
+		title: "Impinha-Chan",
+		description:
+			"Este é um projeto meu em que me dediquei para este bot já que uma amiga passou a posse de um servidor na plataforma Discord com uma grande quantidade de membros, e eu acabei aceitando além disso aproveitei para melhorar tudo o que tinha.",
+		url: "https://discord.foru.website",
+		image: "https://i.imgur.com/PuizUAY.png",
+		type: "Bot",
+		deprecated: false,
+	},
+	{
+		title: "Keiko",
+		description:
+			"Um projeto feito com grande carinho e amor pois foi o primeiro dos sistemas VIP's de tal forma automático que já fiz na minha vida, os vips são registrados pela equipe, assim que registrados, todos podem acessar comandos para criar o seu próprio cargo personalizado e muito mais!",
+		url: "https://discord.gg/mugiwaras",
+		image: "https://i.imgur.com/wpvpCDs.png",
+		type: "Bot",
+		deprecated: false,
+	},
+	{
+		title: "The Reaper",
+		description:
+			"Após a minha amiga ter passado a posse do seu servidor e já que tinha outro servidor, era inevitável pessoas que fossem banidas em um servidor irem para outro servidor desrespeitarem as regras e para isso inventei uma espécie de bot em ban networking onde podia-se definir a gravidade 1 para banimentos só naquele servidor ou a gravidade 2 para banimentos em todos os servidores onde o bot se encontra.",
+		url: "https://discord.gg/TnvvwUStHK",
+		image: "https://i.imgur.com/5hoRWaR.png",
+		type: "Bot",
+		deprecated: true,
+		githubURL: "https://github.com/Discord-Security/ds-the-reaper-bot",
+	},
+	{
+		title: "ANS - ANGELS",
+		description:
+			"Um bot no Discord cujo objetivo é melhorar a sua comunidade com as variadas funções de moderação, parcerias, ticket, registro. Com um sistema totalmente dinâmico para que o cliente não precise de se dar ao trabalho de fazer tudo em sua comunidade.",
+		url: "https://discord.gg/jwzXeK5wfh",
+		image: "https://i.imgur.com/aiKVGIV.png",
+		type: "Bot",
+		deprecated: false,
+	},
+	{
+		title: "KurielDev",
+		description:
+			"Realizado em NextJS, eu precisei renovar ou fazer um novo portfólio para mostrar que sou capaz de tal, portanto aqui está a minha obra principal que é a que você vê mesmo agorinha, com novos sistemas e um novo visual totalmente inovador mas o vermelho e a simplicidade permanecendo como o principal do site!",
+		image: "https://i.imgur.com/Rz4RC1T.png",
+		url: "https://kurieldev.vercel.app",
+		type: "Website",
+		deprecated: false,
+	},
+	{
+		title: "AnimesGG",
+		description:
+			"Um projeto que inicialmente virou um desafio: construir um site de assistir animes em apenas 3 dias, a brincadeira nem era para ser considerada séria mas após isso certos investidores viram meu potencial e quiseram que eu continuasse a desenvolver grande parte do projeto para ficar melhor e mais completo e ser lançado para a internet.",
+		image: "https://i.imgur.com/tRiy7wf.png",
+		url: "https://www.animesgg.com",
+		type: "Website",
+		deprecated: true,
+	},
+	{
+		title: "Portfólio do Locutor",
+		description:
+			"O Admininstrador do Goularte, também conhecido como Locutor, decidiu me pedir para lhe fazer um portfólio novo, ele precisava de um visual melhor e de algo que fosse mais responsivo e mais facilitado para colocar as informações. Este também foi realizado com TailwindCSS e NextJS.",
+		image: "https://i.imgur.com/LVupMzl.png",
+		url: "https://locutor.work",
+		type: "Website",
+		deprecated: false,
+	},
+	{
+		title: "Bingo (Servidor do Goularte)",
+		description:
+			"Um simples bot de bingo que gerava milhares de cartelas em forma de imagem para os demasiados usuários que participaram do evento, os participantes tinham que colaborar a dizer quando ganhavam a cartela e assim o admininstrador poderia validar a sua cartela.",
+		image: "https://i.imgur.com/tDkboWO.png",
+		url: "https://discord.gg/gou",
+		type: "Bot",
+		deprecated: true,
+	},
+	{
+		title: "Midas (Midas Store)",
+		description:
+			"Um bot de ticket para falar com os responsáveis da Midas Store, permitindo assim V-Bucks com preços mais acessíveis e com total segurança.",
+		image: "https://i.imgur.com/4KLlQmT.jpeg",
+		url: "https://discord.gg/4NJdrRmxdT",
+		type: "Bot",
+		deprecated: false,
+	},
+];
