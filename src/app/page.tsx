@@ -36,7 +36,7 @@ export default function Home() {
 	};
 
 	const socials = [
-		{ url: "https://wa.me/+351933615443", Icon: TbBrandWhatsapp },
+		{ url: "https://wa.me/+351936973242", Icon: TbBrandWhatsapp },
 		{ url: "https://github.com/Kuriel23", Icon: TbBrandGithub },
 		{ url: "https://www.instagram.com/kurieldev/", Icon: TbBrandInstagram },
 		{ url: "https://www.behance.net/bruno_ramos", Icon: TbBrandBehance },
