@@ -18,13 +18,22 @@ export const projects = [
 		deprecated: false,
 	},
 	{
+		title: "InsideLight",
+		description:
+			"A InsideLight é uma empresa de arquitetos de iluminária que pretendia um website em WordPress junto com Elementor, assim permitindo o fácil controle para adicionar e alterar certas áreas. Este foi pedido para usar um tema, onde foram aplicadas diversas mudanças necessárias para o gosto do cliente.",
+		image: "https://i.imgur.com/9pMWv1u.png",
+		url: "https://insidelight.pt",
+		type: "Website",
+		deprecated: false,
+	},
+	{
 		title: "Monstro Colectivo",
 		description:
 			"Desenvolvido com WordPress e Elementor. Agora, o mesmo conta com um sistema de internacionalização entre PT-PT ou EN-US, um design novo e vários novos sistemas de forma dinâmica, já que o website antigo não usava um CMS e era feito em SquareSpace.",
 		image: "https://i.imgur.com/HLZQU8N.jpeg",
 		url: "https://monstrocolectivo.com",
 		type: "Website",
-		deprecated: true,
+		deprecated: false,
 	},
 	{
 		title: "Impinha-Chan",
@@ -53,15 +62,6 @@ export const projects = [
 		type: "Bot",
 		deprecated: true,
 		githubURL: "https://github.com/Discord-Security/ds-the-reaper-bot",
-	},
-	{
-		title: "ANS - ANGELS",
-		description:
-			"Um bot no Discord cujo objetivo é melhorar a sua comunidade com as variadas funções de moderação, parcerias, ticket, registro. Com um sistema totalmente dinâmico para que o cliente não precise de se dar ao trabalho de fazer tudo em sua comunidade.",
-		url: "https://discord.gg/jwzXeK5wfh",
-		image: "https://i.imgur.com/aiKVGIV.png",
-		type: "Bot",
-		deprecated: false,
 	},
 	{
 		title: "KurielDev",
