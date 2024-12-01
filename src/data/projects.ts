@@ -77,7 +77,7 @@ export const projects = [
 		description:
 			"Um projeto que inicialmente virou um desafio: construir um site de assistir animes em apenas 3 dias, a brincadeira nem era para ser considerada séria mas após isso certos investidores viram meu potencial e quiseram que eu continuasse a desenvolver grande parte do projeto para ficar melhor e mais completo e ser lançado para a internet.",
 		image: "https://i.imgur.com/tRiy7wf.png",
-		url: "https://www.animesgg.com",
+		url: "https://web.archive.org/web/20240203220032/https://www.animesgg.com/",
 		type: "Website",
 		deprecated: true,
 	},
