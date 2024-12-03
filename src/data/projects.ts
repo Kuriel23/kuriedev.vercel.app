@@ -85,7 +85,7 @@ export const projects = [
 		title: "Portfólio do Locutor",
 		description:
 			"O Admininstrador do Goularte, também conhecido como Locutor, decidiu me pedir para lhe fazer um portfólio novo, ele precisava de um visual melhor e de algo que fosse mais responsivo e mais facilitado para colocar as informações. Este também foi realizado com TailwindCSS e NextJS.",
-		image: "https://i.imgur.com/LVupMzl.png",
+		image: "https://i.ibb.co/PDB4GrY/image.png",
 		url: "https://locutor.work",
 		type: "Website",
 		deprecated: false,
