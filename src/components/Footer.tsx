@@ -12,6 +12,16 @@ export default function Footer() {
 				{`©️ ${new Date().getFullYear()}`}
 				<span className="text-principal">KurielDev</span>
 			</Link>
+			<a
+				target="_blank"
+				rel="noreferrer"
+				href="https://www.zaask.pt/user/kuriel"
+			>
+				<img
+					src="https://www.zaask.pt/widget?user=905574&widget=pro-findme"
+					alt=""
+				/>
+			</a>
 		</footer>
 	);
 }
