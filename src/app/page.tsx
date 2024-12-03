@@ -31,6 +31,16 @@ import Image from "next/image";
 export default function Home() {
 	const [value, setValue] = useState<Selection>(new Set(["Todos"]));
 
+	const birthDate = new Date("2006-11-14");
+	const today = new Date();
+	const age = today.getFullYear() - birthDate.getFullYear();
+	const isBirthdayPassed =
+		today.getMonth() > birthDate.getMonth() ||
+		(today.getMonth() === birthDate.getMonth() &&
+			today.getDate() >= birthDate.getDate());
+
+	const finalAge = isBirthdayPassed ? age : age - 1;
+
 	const handleSelectionChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
 		setValue(new Set([e.target.value]));
 	};
@@ -166,13 +176,17 @@ export default function Home() {
 								Olá, sou <strong className="text-principal">Bruno Ramos</strong>
 								! 👋
 							</h1>
+							<h2 className="text-xl text-center mb-4">
+								Tenho {finalAge} anos, sempre fui apaixonado por tecnologia e
+								decidi aprender programação a partir de 2018. Desde então
+								aprendi Python, Javascript e Typescript. Acredito que a
+								tecnologia pode ajudar o mundo em diversos âmbitos.
+							</h2>
 							<h2 className="text-xl text-center">
 								Como desenvolvedor full stack, bem como designer, ofereço
-								serviços diversos. Meu foco é desenvolver sites modernos com
-								alta qualidade, otimização para SEO e responsividade. Se você
-								deseja mais informações sobre qualquer um dos serviços que
-								ofereço, podemos entrar em contato via Discord ou WhatsApp para
-								discutir detalhes.
+								serviços diversos. Se você deseja mais informações sobre
+								qualquer um dos serviços que ofereço, podemos entrar em contato
+								via Discord ou WhatsApp para discutir detalhes.
 							</h2>
 						</div>
 						<div className="flex max-lg:flex-col justify-between mt-5 max-w-2xl w-full gap-3">
@@ -193,7 +207,7 @@ export default function Home() {
 								className="bg-principal p-3 rounded-xl flex gap-2 justify-center items-center hover:bg-red-600 w-full"
 							>
 								<TbFile size={"24"} />
-								<p className="text-xl">Currículo</p>
+								<p className="text-xl tracking-wide">Currículo</p>
 							</Link>
 						</div>
 					</div>
