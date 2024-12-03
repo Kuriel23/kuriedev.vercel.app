@@ -149,7 +149,7 @@ export default function Home() {
 				className="w-full mx-auto"
 				classNames={{
 					cursor: "bg-principal",
-					tabList: "mx-auto",
+					tabList: "mx-auto scroll-m-1 scrollbar-default scroll-smooth",
 					tabContent: "group-data-[selected=true]:text-principal",
 				}}
 				size="lg"
