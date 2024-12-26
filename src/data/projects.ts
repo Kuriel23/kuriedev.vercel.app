@@ -7,6 +7,7 @@ export const projects = [
 		url: "https://imperionetwork.me",
 		type: "Website",
 		deprecated: false,
+		tags: ["Prismic", "NextJS", "React", "TailwindCSS", "API", "TypeScript"],
 	},
 	{
 		title: "Calculadora fácil de proporção de tela",
@@ -16,6 +17,19 @@ export const projects = [
 		url: "https://aspect-ratio-calculadora.glitch.me",
 		type: "Website",
 		deprecated: false,
+		tags: ["HTML", "CSS", "JavaScript"],
+	},
+	{
+		title: "Calculador de idade",
+		description:
+			"Pertencendo a um desafio do Frontend Mentor, este tinha o intuito de construir um calculador de idade funcional parecido com o design proposto por eles, obtendo ainda validação de erros e responsividade para tornar como se fosse uma aplicação comum.",
+		image:
+			"https://github.com/Kuriel23/age-calculator/blob/master/image.png?raw=true",
+		url: "https://age-calculator-kuriel.vercel.app/",
+		githubURL: "https://github.com/Kuriel23/age-calculator/tree/master",
+		type: "Website",
+		deprecated: false,
+		tags: ["Astro", "TailwindCSS"],
 	},
 	{
 		title: "InsideLight",
@@ -25,6 +39,7 @@ export const projects = [
 		url: "https://insidelight.pt",
 		type: "Website",
 		deprecated: false,
+		tags: ["WordPress", "Elementor", "Yoast SEO", "Custom Post Type"],
 	},
 	{
 		title: "Monstro Colectivo",
@@ -34,6 +49,14 @@ export const projects = [
 		url: "https://monstrocolectivo.com",
 		type: "Website",
 		deprecated: false,
+		tags: [
+			"WordPress",
+			"Elementor",
+			"Yoast SEO",
+			"WP Rocket",
+			"Ivory Search",
+			"Custom Post Type",
+		],
 	},
 	{
 		title: "Impinha-Chan",
@@ -43,6 +66,7 @@ export const projects = [
 		image: "https://i.imgur.com/PuizUAY.png",
 		type: "Bot",
 		deprecated: false,
+		tags: ["Discord.JS", "MongoDB", "Prisma", "API"],
 	},
 	{
 		title: "Keiko",
@@ -52,6 +76,7 @@ export const projects = [
 		image: "https://i.imgur.com/wpvpCDs.png",
 		type: "Bot",
 		deprecated: false,
+		tags: ["Discord.JS", "MongoDB", "API"],
 	},
 	{
 		title: "The Reaper",
@@ -62,6 +87,7 @@ export const projects = [
 		type: "Bot",
 		deprecated: true,
 		githubURL: "https://github.com/Discord-Security/ds-the-reaper-bot",
+		tags: ["Discord.JS", "MongoDB", "API"],
 	},
 	{
 		title: "KurielDev",
@@ -71,6 +97,7 @@ export const projects = [
 		url: "https://kurieldev.vercel.app",
 		type: "Website",
 		deprecated: false,
+		tags: ["NextJS", "React", "TailwindCSS", "NextUI", "TypeScript"],
 	},
 	{
 		title: "AnimesGG",
@@ -80,6 +107,7 @@ export const projects = [
 		url: "https://web.archive.org/web/20240203220032/https://www.animesgg.com/",
 		type: "Website",
 		deprecated: true,
+		tags: ["NextJS", "React", "TailwindCSS", "JavaScript"],
 	},
 	{
 		title: "Portfólio do Locutor",
@@ -89,6 +117,7 @@ export const projects = [
 		url: "https://locutor.work",
 		type: "Website",
 		deprecated: false,
+		tags: ["NextJS", "React", "TailwindCSS", "NextUI", "TypeScript", "Webhook"],
 	},
 	{
 		title: "Bingo (Servidor do Goularte)",
@@ -98,6 +127,7 @@ export const projects = [
 		url: "https://discord.gg/gou",
 		type: "Bot",
 		deprecated: true,
+		tags: ["Discord.JS", "Prisma", "MongoDB", "Vercel/og"],
 	},
 	{
 		title: "Midas (Midas Store)",
@@ -107,5 +137,6 @@ export const projects = [
 		url: "https://discord.gg/4NJdrRmxdT",
 		type: "Bot",
 		deprecated: false,
+		tags: ["Discord.JS"],
 	},
 ];

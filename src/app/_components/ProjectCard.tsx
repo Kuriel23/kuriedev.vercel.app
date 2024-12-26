@@ -10,6 +10,7 @@ interface ProjectCardProps {
 	type: string;
 	deprecated: boolean;
 	githubURL: string | undefined;
+	tags: string[];
 }
 export default function ProjectCard({
 	title,
@@ -19,6 +20,7 @@ export default function ProjectCard({
 	type,
 	deprecated,
 	githubURL,
+	tags,
 }: ProjectCardProps) {
 	return (
 		<div className="bg-gray-800 w-full rounded-xl flex justify-between items-center h-full mb-5 p-3 xl:gap-10 max-xl:flex-col">
@@ -66,6 +68,16 @@ export default function ProjectCard({
 					</div>
 				</div>
 				<p className="text-gray-400 max-xl:text-center">{description}</p>
+				<div className="flex gap-1 mt-2">
+				{tags.map((_tech) => (
+					<p
+						key={_tech}
+						className="px-2 rounded-md text-gray-400 bg-gray-600/20 capitalize"
+					>
+						{_tech}
+					</p>
+				))}
+				</div>
 			</div>
 		</div>
 	);

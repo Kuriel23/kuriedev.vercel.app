@@ -291,6 +291,7 @@ export default function Home() {
 										type={project.type}
 										deprecated={project.deprecated}
 										githubURL={project.githubURL}
+										tags={project.tags}
 									/>
 								))}
 						</div>
