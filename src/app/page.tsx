@@ -200,11 +200,15 @@ export default function Home() {
 							</Link>
 							<div className="w-full flex gap-3">
 								{socials.map((card) => (
-									<SocialButton key={card.url} url={card.url} Icon={card.Icon} />
+									<SocialButton
+										key={card.url}
+										url={card.url}
+										Icon={card.Icon}
+									/>
 								))}
 							</div>
 							<Link
-								href="https://drive.google.com/file/d/1XV80K2ricVkICJG239ddYYGpXGeMKgza/view"
+								href="https://drive.google.com/file/d/1Zlw999LreEb8ismHbDFqxcPcHLcWuSj_/view?usp=sharing"
 								target="_blank"
 								className="bg-principal p-3 rounded-xl flex gap-2 justify-center items-center hover:bg-red-600 w-full"
 							>
