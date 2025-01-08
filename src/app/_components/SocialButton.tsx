@@ -11,7 +11,7 @@ export default function SocialButton({ url, Icon }: SocialButtonProps) {
 		<Link
 			href={url}
 			target="_blank"
-			className="bg-gray-800 p-3 rounded-xl flex gap-2 justify-center items-center hover:bg-gray-700"
+			className="bg-gray-800 p-3 rounded-xl flex gap-2 justify-center items-center hover:bg-gray-700 w-full"
 		>
 			<Icon size={"24"} />
 		</Link>

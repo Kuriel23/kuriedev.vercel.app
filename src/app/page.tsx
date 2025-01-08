@@ -198,9 +198,11 @@ export default function Home() {
 								<TbBrandDiscordFilled size={"24"} />
 								<p className="text-xl">kuriel.</p>
 							</Link>
-							{socials.map((card) => (
-								<SocialButton key={card.url} url={card.url} Icon={card.Icon} />
-							))}
+							<div className="w-full flex gap-3">
+								{socials.map((card) => (
+									<SocialButton key={card.url} url={card.url} Icon={card.Icon} />
+								))}
+							</div>
 							<Link
 								href="https://drive.google.com/file/d/1XV80K2ricVkICJG239ddYYGpXGeMKgza/view"
 								target="_blank"
