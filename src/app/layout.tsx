@@ -44,7 +44,11 @@ export default function RootLayout({
 				{children}
 				<Footer />
 			</body>
-			<link href="https://fonts.cdnfonts.com/css/leelawadee" rel="stylesheet" />
+			<link
+				href="https://fonts.cdnfonts.com/css/leelawadee"
+				rel="stylesheet"
+				precedence="default"
+			/>
 		</html>
 	);
 }
