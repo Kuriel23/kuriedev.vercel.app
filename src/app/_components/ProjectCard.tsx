@@ -68,15 +68,15 @@ export default function ProjectCard({
 					</div>
 				</div>
 				<p className="text-gray-400 max-xl:text-center">{description}</p>
-				<div className="flex gap-1 mt-2">
-				{tags.map((_tech) => (
-					<p
-						key={_tech}
-						className="px-2 rounded-md text-gray-400 bg-gray-600/20 capitalize"
-					>
-						{_tech}
-					</p>
-				))}
+				<div className="flex flex-wrap gap-1 mt-2 w-full">
+					{tags.map((_tech) => (
+						<p
+							key={_tech}
+							className="px-2 py-1 text-sm rounded-md text-gray-400 bg-gray-600/20 capitalize"
+						>
+							{_tech}
+						</p>
+					))}
 				</div>
 			</div>
 		</div>
