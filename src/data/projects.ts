@@ -97,7 +97,7 @@ export const projects = [
 		url: "https://kurieldev.vercel.app",
 		type: "Website",
 		deprecated: false,
-		tags: ["NextJS", "React", "TailwindCSS", "NextUI", "TypeScript"],
+		tags: ["NextJS", "React", "TailwindCSS", "Shadcn", "TypeScript"],
 	},
 	{
 		title: "AnimesGG",
@@ -117,7 +117,7 @@ export const projects = [
 		url: "https://locutor.work",
 		type: "Website",
 		deprecated: false,
-		tags: ["NextJS", "React", "TailwindCSS", "NextUI", "TypeScript", "Webhook"],
+		tags: ["NextJS", "React", "TailwindCSS", "HeroUI", "TypeScript", "Webhook"],
 	},
 	{
 		title: "Bingo (Servidor do Goularte)",
