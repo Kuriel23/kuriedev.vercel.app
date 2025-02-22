@@ -1,12 +1,5 @@
 "use client";
 
-import {
-	Select,
-	SelectItem,
-	type Selection,
-	Tab,
-	Tabs,
-} from "@nextui-org/react";
 import Link from "next/link";
 import {
 	TbBrandBehance,
@@ -27,9 +20,17 @@ import { useState } from "react";
 import ProjectCard from "./_components/ProjectCard";
 import { projects } from "@/data/projects";
 import Image from "next/image";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import {
+	Select,
+	SelectContent,
+	SelectItem,
+	SelectTrigger,
+	SelectValue,
+} from "@/components/ui/select";
 
 export default function Home() {
-	const [value, setValue] = useState<Selection>(new Set(["Todos"]));
+	const [value, setValue] = useState("Todos");
 
 	const birthDate = new Date("2006-11-14");
 	const today = new Date();
@@ -41,8 +42,8 @@ export default function Home() {
 
 	const finalAge = isBirthdayPassed ? age : age - 1;
 
-	const handleSelectionChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
-		setValue(new Set([e.target.value]));
+	const handleSelectChange = (value: string) => {
+		setValue(value);
 	};
 
 	const socials = [
@@ -142,27 +143,26 @@ export default function Home() {
 
 	return (
 		<main className="flex flex-col justify-center w-full px-3 lg:px-24 py-3">
-			<Tabs
-				aria-label="HeaderHome"
-				color="danger"
-				variant="underlined"
-				className="w-full mx-auto"
-				classNames={{
-					cursor: "bg-principal",
-					tabList: "mx-auto scroll-m-1 scrollbar-default scroll-smooth",
-					tabContent: "group-data-[selected=true]:text-principal",
-				}}
-				size="lg"
-			>
-				<Tab
-					key="aboutme"
-					title={
-						<div className="flex items-center space-x-2">
-							<TbUser />
-							<span>Sobre Mim</span>
-						</div>
-					}
-				>
+			<Tabs defaultValue="aboutme" className="w-full h-auto">
+				<TabsList className="overflow-x-auto w-full flex max-md:justify-start justify-center bg-transparent h-fit">
+					<TabsTrigger value="aboutme">
+						<TbUser />
+						<span>Sobre Mim</span>
+					</TabsTrigger>
+					<TabsTrigger value="projects">
+						<TbBriefcase />
+						<span>Projetos</span>
+					</TabsTrigger>
+					<TabsTrigger value="tech">
+						<TbDeviceLaptop />
+						<span>Tecnologias</span>
+					</TabsTrigger>
+					<TabsTrigger value="services">
+						<TbTool />
+						<span>Serviços</span>
+					</TabsTrigger>
+				</TabsList>
+				<TabsContent value="aboutme">
 					<div className="flex flex-col justify-center items-center flex-grow h-full w-full px-3 lg:px-24 py-3">
 						<Image
 							alt="avatar"
@@ -217,72 +217,29 @@ export default function Home() {
 							</Link>
 						</div>
 					</div>
-				</Tab>
-				<Tab
-					key="projects"
-					title={
-						<div className="flex items-center space-x-2">
-							<TbBriefcase />
-							<span>Projetos</span>
-						</div>
-					}
-				>
+				</TabsContent>
+				<TabsContent value="projects">
 					<div className="flex flex-col gap-7 justify-center items-center w-full px-3 lg:px-24">
 						<h1 className="text-principal text-3xl font-bold">Projetos</h1>
-						<Select
-							label="Filtrar projetos por:"
-							variant="faded"
-							placeholder="Selecione um filtro"
-							selectedKeys={Array.from(value)}
-							className="max-w-44"
-							onChange={handleSelectionChange}
-							radius="md"
-							classNames={{
-								label: "text-gray-300 group-data-[filled=true]:text-gray-300",
-								trigger: "min-h-unit-16 bg-gray-800 border-gray-800",
-								listboxWrapper: "max-h-[400px] bg-gray-800 border-gray-800",
-								value: "text-white group-data-[has-value=true]:text-white",
-								listbox: "rounded-xl",
-							}}
-							listboxProps={{
-								itemClasses: {
-									base: [
-										"rounded-md",
-										"text-gray-300",
-										"transition-opacity",
-										"data-[hover=true]:text-foreground",
-										"data-[hover=true]:bg-gray-800",
-										"ring-gray-800",
-										"data-[selectable=true]:focus:bg-gray-900",
-										"data-[selectable=true]:focus:text-gray-300",
-										"data-[pressed=true]:opacity-70",
-										"before:bg-gray-800",
-									],
-								},
-							}}
-							popoverProps={{
-								classNames: {
-									base: "before:bg-gray-800 rounded-xl",
-									content: "p-0 bg-gray-800 rounded-xl",
-								},
-							}}
-						>
-							<SelectItem key="Todos" value="Todos">
-								Todos
-							</SelectItem>
-							<SelectItem key="Bot" value="Bot">
-								Bots
-							</SelectItem>
-							<SelectItem key="Website" value="Website">
-								Websites
-							</SelectItem>
+						<Select onValueChange={handleSelectChange} defaultValue="Todos">
+							<SelectTrigger className="max-w-44 rounded-xl h-auto border-red-500 bg-gray-800">
+								<div className="flex flex-col justify-start items-start gap-y-1">
+									<p className="text-xs">Filtrar projetos por:</p>
+									<SelectValue placeholder="Todos" />
+								</div>
+							</SelectTrigger>
+							<SelectContent className="bg-gray-800 rounded-xl text-white border-red-500">
+								<SelectItem value="Todos">Todos</SelectItem>
+								<SelectItem value="Bot">Bots</SelectItem>
+								<SelectItem value="Website">Websites</SelectItem>
+							</SelectContent>
 						</Select>
 						<div className="gap-3">
 							{projects
 								.filter((project) => {
-									if (value === "all" || value.has("") || value.has("Todos"))
+									if (value === "all" || value === "" || value === "Todos")
 										return true;
-									return value.has(project.type);
+									return value === project.type;
 								})
 								.sort((a, b) => a.title.localeCompare(b.title))
 								.sort((a, b) => a.type.localeCompare(b.type) * -1)
@@ -302,31 +259,15 @@ export default function Home() {
 								))}
 						</div>
 					</div>
-				</Tab>
-				<Tab
-					key="tech"
-					title={
-						<div className="flex items-center space-x-2">
-							<TbDeviceLaptop />
-							<span>Tecnologias</span>
-						</div>
-					}
-				>
+				</TabsContent>
+				<TabsContent value="tech">
 					<div className="grid grid-cols-1 sm:grid-cols-4 gap-12 justify-center items-center w-full px-3 my-10 lg:px-24">
 						{techCardsData.map((card) => (
 							<TechCard key={card.name} name={card.name} imgURL={card.imgURL} />
 						))}
 					</div>
-				</Tab>
-				<Tab
-					key="services"
-					title={
-						<div className="flex items-center space-x-2">
-							<TbTool />
-							<span>Serviços</span>
-						</div>
-					}
-				>
+				</TabsContent>
+				<TabsContent value="services">
 					<div className="grid grid-cols-1 sm:grid-cols-2 gap-5 justify-center items-center w-full px-3 my-10">
 						{serviceCardsData.map((card) => (
 							<ServiceCard
@@ -337,7 +278,7 @@ export default function Home() {
 							/>
 						))}
 					</div>
-				</Tab>
+				</TabsContent>
 			</Tabs>
 		</main>
 	);

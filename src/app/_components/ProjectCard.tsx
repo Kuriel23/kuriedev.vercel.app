@@ -68,7 +68,7 @@ export default function ProjectCard({
 					</div>
 				</div>
 				<p className="text-gray-400 max-xl:text-center">{description}</p>
-				<div className="flex flex-wrap gap-1 mt-2 w-full">
+				<div className="flex flex-wrap gap-1 mt-2 w-full max-xl:justify-center">
 					{tags.map((_tech) => (
 						<p
 							key={_tech}
