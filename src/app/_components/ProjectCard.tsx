@@ -24,13 +24,13 @@ export default function ProjectCard({
 }: ProjectCardProps) {
 	return (
 		<div className="bg-gray-800 w-full rounded-xl flex justify-between items-center h-full mb-5 p-3 xl:gap-10 max-xl:flex-col">
-			<picture className="rounded-lg overflow-hidden block">
+			<picture className="rounded-lg overflow-hidden block shadow-xl">
 				<Image
 					src={image}
 					alt={title}
 					width={1280}
 					height={0}
-					className="w-64 aspect-video hover:scale-125 ease-in duration-150"
+					className="w-full xl:w-96 transition-transform transform hover:scale-110 ease-in duration-150"
 				/>
 			</picture>
 			<div className="flex flex-col w-full">

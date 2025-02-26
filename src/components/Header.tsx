@@ -13,6 +13,7 @@ export default function Header() {
 				href={
 					"https://kurieldev-vercel-app.translate.goog/?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp&_x_tr_hist=true"
 				}
+				title="Translate website"
 				className="bg-gray-800 text-white text-center rounded-xl flex items-center justify-center p-1 w-10 h-10"
 			>
 				<TbWorld size={24} />

@@ -47,10 +47,10 @@ export default function Home() {
 	};
 
 	const socials = [
-		{ url: "https://wa.me/+351936973242", Icon: TbBrandWhatsapp },
-		{ url: "https://github.com/Kuriel23", Icon: TbBrandGithub },
-		{ url: "https://www.instagram.com/kurieldev/", Icon: TbBrandInstagram },
-		{ url: "https://www.behance.net/bruno_ramos", Icon: TbBrandBehance },
+		{ url: "https://wa.me/+351936973242", title: "Whatsapp", Icon: TbBrandWhatsapp },
+		{ url: "https://github.com/Kuriel23", title: "GitHub", Icon: TbBrandGithub },
+		{ url: "https://www.instagram.com/kurieldev/", title: "Instagram", Icon: TbBrandInstagram },
+		{ url: "https://www.behance.net/bruno_ramos", title: "Behance", Icon: TbBrandBehance },
 	];
 
 	const techCardsData = [
@@ -155,7 +155,7 @@ export default function Home() {
 					</TabsTrigger>
 					<TabsTrigger value="tech">
 						<TbDeviceLaptop />
-						<span>Tecnologias</span>
+						<span>Techs</span>
 					</TabsTrigger>
 					<TabsTrigger value="services">
 						<TbTool />
@@ -177,7 +177,7 @@ export default function Home() {
 								! 👋
 							</h1>
 							<h2 className="text-xl text-center mb-4">
-								Tenho {finalAge} anos, sempre fui apaixonado por tecnologia e
+								Nascido em Portugal, tenho {finalAge} anos, sempre fui apaixonado por tecnologia e
 								decidi aprender programação a partir de 2018. Desde então
 								aprendi Python, Javascript e Typescript. Acredito que a
 								tecnologia pode ajudar o mundo em diversos âmbitos.
@@ -194,6 +194,8 @@ export default function Home() {
 								href="https://discord.com/users/354233941550694400"
 								target="_blank"
 								className="bg-gray-800 p-3 rounded-xl flex gap-2 justify-center items-center hover:bg-gray-700 w-full"
+								title="Discord"
+								rel="noopener"
 							>
 								<TbBrandDiscordFilled size={"24"} />
 								<p className="text-xl">kuriel.</p>
@@ -201,6 +203,7 @@ export default function Home() {
 							<div className="w-full flex gap-3">
 								{socials.map((card) => (
 									<SocialButton
+										title={card.title}
 										key={card.url}
 										url={card.url}
 										Icon={card.Icon}
@@ -210,6 +213,8 @@ export default function Home() {
 							<Link
 								href="https://drive.google.com/file/d/1Zlw999LreEb8ismHbDFqxcPcHLcWuSj_/view?usp=sharing"
 								target="_blank"
+								title="Currículo"
+								rel="noopener"
 								className="bg-principal p-3 rounded-xl flex gap-2 justify-center items-center hover:bg-red-600 w-full"
 							>
 								<TbFile size={"24"} />
