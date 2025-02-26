@@ -13,7 +13,7 @@ export const projects = [
 		title: "Calculadora fácil de proporção de tela",
 		description:
 			"Um dos meus primeiros projetos que permanece inteiramente online até hoje, uma calculadora de aspect ratio feita apenas para fins de se eu poderia restaurar um site inteiro ou ainda estaria fraco nessa habilidade, além disso um sonho de um amigo ter uma calculadora sempre á mão para ocasiões sobre resoluções e aspect ratio.",
-		image: "https://i.imgur.com/b33rK6U.png",
+		image: "https://i.imgur.com/Cry69an.png",
 		url: "https://aspect-ratio-calculadora.glitch.me",
 		type: "Website",
 		deprecated: false,
@@ -26,10 +26,22 @@ export const projects = [
 		image:
 			"https://github.com/Kuriel23/age-calculator/blob/master/image.png?raw=true",
 		url: "https://age-calculator-kuriel.vercel.app/",
-		githubURL: "https://github.com/Kuriel23/age-calculator/tree/master",
+		githubURL: "https://github.com/Kuriel23/age-calculator/",
 		type: "Website",
 		deprecated: false,
 		tags: ["Astro", "TailwindCSS"],
+	},
+	{
+		title: "IP Address Tracker",
+		description:
+			"Pertencendo a um desafio do Frontend Mentor, este tinha o intuito de construir um IP Address Tracker com mapa parecido com o design proposto por eles, obtendo ainda API e responsividade para tornar como se fosse uma aplicação comum.",
+		image:
+			"https://github.com/Kuriel23/ip-address-tracker/blob/master/screenshot.png?raw=true",
+		url: "https://ip-address-tracker-kd.netlify.app/",
+		githubURL: "https://github.com/Kuriel23/ip-address-tracker/",
+		type: "Website",
+		deprecated: false,
+		tags: ["Astro", "TailwindCSS", "API"],
 	},
 	{
 		title: "InsideLight",
@@ -61,12 +73,12 @@ export const projects = [
 	{
 		title: "Impinha-Chan",
 		description:
-			"Este é um projeto meu em que me dediquei para este bot já que uma amiga passou a posse de um servidor na plataforma Discord com uma grande quantidade de membros, e eu acabei aceitando além disso aproveitei para melhorar tudo o que tinha.",
+			"Um bot para o meu servidor For You que consiste em entretenimento, inteligência artificial, e moderação ou gestão de recursos. Sendo usado para criar eventos, ajudar na publicação das redes sociais da Império Network e muito mais.",
 		url: "https://discord.foru.website",
-		image: "https://i.imgur.com/PuizUAY.png",
+		image: "https://i.imgur.com/M6Pc0Vr.png",
 		type: "Bot",
 		deprecated: false,
-		tags: ["Discord.JS", "MongoDB", "Prisma", "API"],
+		tags: ["Discord.JS", "MongoDB", "Prisma", "API", "OpenAI"],
 	},
 	{
 		title: "Keiko",
@@ -81,9 +93,9 @@ export const projects = [
 	{
 		title: "The Reaper",
 		description:
-			"Após a minha amiga ter passado a posse do seu servidor e já que tinha outro servidor, era inevitável pessoas que fossem banidas em um servidor irem para outro servidor desrespeitarem as regras e para isso inventei uma espécie de bot em ban networking onde podia-se definir a gravidade 1 para banimentos só naquele servidor ou a gravidade 2 para banimentos em todos os servidores onde o bot se encontra.",
+			"Após a minha amiga ter passado a posse do seu servidor e já que tinha outro servidor, era inevitável pessoas que fossem banidas em um servidor irem para outro servidor desrespeitarem as regras e para isso inventei \"ban networking\" onde podia-se definir a gravidade 1 para banimentos só naquele servidor ou a gravidade 2 para banimentos em todos os servidores onde o bot está.",
 		url: "https://discord.gg/TnvvwUStHK",
-		image: "https://i.imgur.com/5hoRWaR.png",
+		image: "https://i.imgur.com/yxQoOmV.png",
 		type: "Bot",
 		deprecated: true,
 		githubURL: "https://github.com/Discord-Security/ds-the-reaper-bot",
@@ -102,7 +114,7 @@ export const projects = [
 	{
 		title: "AnimesGG",
 		description:
-			"Um projeto que inicialmente virou um desafio: construir um site de assistir animes em apenas 3 dias, a brincadeira nem era para ser considerada séria mas após isso certos investidores viram meu potencial e quiseram que eu continuasse a desenvolver grande parte do projeto para ficar melhor e mais completo e ser lançado para a internet.",
+			"Um projeto que inicialmente virou um desafio: construir um site de assistir animes em apenas 3 dias, a brincadeira nem era para ser considerada séria mas após isso certos investidores viram meu potencial e quiseram que eu continuasse a desenvolver grande parte do projeto para ficar melhor e mais completo e ser lançado.",
 		image: "https://i.imgur.com/tRiy7wf.png",
 		url: "https://web.archive.org/web/20240203220032/https://www.animesgg.com/",
 		type: "Website",
@@ -112,7 +124,7 @@ export const projects = [
 	{
 		title: "Portfólio do Locutor",
 		description:
-			"O Admininstrador do Goularte, também conhecido como Locutor, decidiu me pedir para lhe fazer um portfólio novo, ele precisava de um visual melhor e de algo que fosse mais responsivo e mais facilitado para colocar as informações. Este também foi realizado com TailwindCSS e NextJS.",
+			"O Admininstrador do Bonfire, conhecido como Locutor, decidiu me pedir para lhe fazer um portfólio novo, ele precisava de um visual melhor e de algo que fosse mais responsivo e mais facilitado para colocar as informações. Este também foi realizado com TailwindCSS e NextJS.",
 		image: "https://i.ibb.co/PDB4GrY/image.png",
 		url: "https://locutor.work",
 		type: "Website",
@@ -128,15 +140,5 @@ export const projects = [
 		type: "Bot",
 		deprecated: true,
 		tags: ["Discord.JS", "Prisma", "MongoDB", "Vercel/og"],
-	},
-	{
-		title: "Midas (Midas Store)",
-		description:
-			"Um bot de ticket para falar com os responsáveis da Midas Store, permitindo assim V-Bucks com preços mais acessíveis e com total segurança.",
-		image: "https://i.imgur.com/4KLlQmT.jpeg",
-		url: "https://discord.gg/4NJdrRmxdT",
-		type: "Bot",
-		deprecated: false,
-		tags: ["Discord.JS"],
 	},
 ];
