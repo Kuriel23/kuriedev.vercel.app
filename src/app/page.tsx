@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import {
+	TbBlockquote,
 	TbBrandBehance,
 	TbBrandDiscordFilled,
 	TbBrandGithub,
@@ -10,6 +11,7 @@ import {
 	TbBriefcase,
 	TbDeviceLaptop,
 	TbFile,
+	TbNews,
 	TbTool,
 	TbUser,
 } from "react-icons/tb";
@@ -47,10 +49,26 @@ export default function Home() {
 	};
 
 	const socials = [
-		{ url: "https://wa.me/+351936973242", title: "Whatsapp", Icon: TbBrandWhatsapp },
-		{ url: "https://github.com/Kuriel23", title: "GitHub", Icon: TbBrandGithub },
-		{ url: "https://www.instagram.com/kurieldev/", title: "Instagram", Icon: TbBrandInstagram },
-		{ url: "https://www.behance.net/bruno_ramos", title: "Behance", Icon: TbBrandBehance },
+		{
+			url: "https://wa.me/+351936973242",
+			title: "Whatsapp",
+			Icon: TbBrandWhatsapp,
+		},
+		{
+			url: "https://github.com/Kuriel23",
+			title: "GitHub",
+			Icon: TbBrandGithub,
+		},
+		{
+			url: "https://www.instagram.com/kurieldev/",
+			title: "Instagram",
+			Icon: TbBrandInstagram,
+		},
+		{
+			url: "https://www.behance.net/bruno_ramos",
+			title: "Behance",
+			Icon: TbBrandBehance,
+		},
 	];
 
 	const techCardsData = [
@@ -161,6 +179,15 @@ export default function Home() {
 						<TbTool />
 						<span>Serviços</span>
 					</TabsTrigger>
+					<Link
+						href="https://kurielsblog.netlify.app/"
+						rel="noopener noreferrer"
+						target="_blank"
+						className="flex max-md:flex-col space-x-2 mx-2 items-center justify-center whitespace-nowrap rounded-md px-3 py-1 text-md font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:text-principal data-[state=active]:border-b-2 border-principal data-[state=active]:shadow"
+					>
+						<TbNews />
+						<span>Blog</span>
+					</Link>
 				</TabsList>
 				<TabsContent value="aboutme">
 					<div className="flex flex-col justify-center items-center flex-grow h-full w-full px-3 lg:px-24 py-3">
@@ -177,10 +204,11 @@ export default function Home() {
 								! 👋
 							</h1>
 							<h2 className="text-xl text-center mb-4">
-								Nascido em Portugal, tenho {finalAge} anos, sempre fui apaixonado por tecnologia e
-								decidi aprender programação a partir de 2018. Desde então
-								aprendi Python, Javascript e Typescript. Acredito que a
-								tecnologia pode ajudar o mundo em diversos âmbitos.
+								Nascido em Portugal, tenho {finalAge} anos, sempre fui
+								apaixonado por tecnologia e decidi aprender programação a partir
+								de 2018. Desde então aprendi Python, Javascript e Typescript.
+								Acredito que a tecnologia pode ajudar o mundo em diversos
+								âmbitos.
 							</h2>
 							<h2 className="text-xl text-center">
 								Como desenvolvedor full stack, bem como designer, ofereço
