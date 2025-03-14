@@ -44,6 +44,17 @@ export const projects = [
 		tags: ["Astro", "TailwindCSS", "API"],
 	},
 	{
+		title: "Finance Stats",
+		description:
+			"Decidi me desafiar um pouco a aprender novas tecnologias e criei um dashboard financeiro que envolvesse ter icons animados, um sistema que muda o tema do site, gráficos com o rosencharts e também que envolvesse drag-and-drop.",
+		image:
+			"https://github.com/Kuriel23/finance-stats/blob/main/images/light.png?raw=true",
+		githubURL: "https://github.com/Kuriel23/finance-stats/tree/main",
+		type: "Website",
+		deprecated: false,
+		tags: ["NextJS", "Rosencharts", "TailwindCSS", "Light/Dark mode", "Swapy"],
+	},
+	{
 		title: "InsideLight",
 		description:
 			"A InsideLight é uma empresa de arquitetos de iluminária que pretendia um website em WordPress junto com Elementor, assim permitindo o fácil controle para adicionar e alterar certas áreas. Este foi pedido para usar um tema, onde foram aplicadas diversas mudanças necessárias para o gosto do cliente.",
@@ -93,7 +104,7 @@ export const projects = [
 	{
 		title: "The Reaper",
 		description:
-			"Após a minha amiga ter passado a posse do seu servidor e já que tinha outro servidor, era inevitável pessoas que fossem banidas em um servidor irem para outro servidor desrespeitarem as regras e para isso inventei \"ban networking\" onde podia-se definir a gravidade 1 para banimentos só naquele servidor ou a gravidade 2 para banimentos em todos os servidores onde o bot está.",
+			'Após a minha amiga ter passado a posse do seu servidor e já que tinha outro servidor, era inevitável pessoas que fossem banidas em um servidor irem para outro servidor desrespeitarem as regras e para isso inventei "ban networking" onde podia-se definir a gravidade 1 para banimentos só naquele servidor ou a gravidade 2 para banimentos em todos os servidores onde o bot está.',
 		url: "https://discord.gg/TnvvwUStHK",
 		image: "https://i.imgur.com/yxQoOmV.png",
 		type: "Bot",
