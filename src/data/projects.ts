@@ -44,6 +44,17 @@ export const projects = [
 		tags: ["Astro", "TailwindCSS", "API"],
 	},
 	{
+		title: "Socunha",
+		description:
+			"A Socunha, é uma empresa familiar com mais de 40 anos de história, foi fundada por um casal visionário em Lisboa. Desde então, a Socunha tem se expandido e decidiu apostar em fazer um website com WordPress para demonstrarem o seu trabalho e a sua história. Com um design escolhido a dedo e com excelência para representar o que a Socunha é.",
+		image:
+			"https://i.imgur.com/8weV6Aq.png",
+		url: "https://socunha.com/",
+		type: "Website",
+		deprecated: false,
+		tags: ["WordPress", "WPBakery"],
+	},
+	{
 		title: "Finance Stats",
 		description:
 			"Decidi me desafiar um pouco a aprender novas tecnologias e criei um dashboard financeiro que envolvesse ter icons animados, um sistema que muda o tema do site, gráficos com o rosencharts e também que envolvesse drag-and-drop.",
