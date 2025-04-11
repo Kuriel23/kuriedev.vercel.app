@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import {
-	TbBlockquote,
 	TbBrandBehance,
 	TbBrandDiscordFilled,
 	TbBrandGithub,
@@ -183,14 +182,14 @@ export default function Home() {
 						href="https://kurielsblog.netlify.app/"
 						rel="noopener noreferrer"
 						target="_blank"
-						className="flex max-md:flex-col space-x-2 mx-2 items-center justify-center whitespace-nowrap rounded-md px-3 py-1 text-md font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:text-principal data-[state=active]:border-b-2 border-principal data-[state=active]:shadow"
+						className="flex max-md:flex-col space-x-2 mx-2 items-center justify-center whitespace-nowrap rounded-md px-3 py-1 text-md font-medium ring-offset-background transition-all focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:text-principal data-[state=active]:border-b-2 border-principal data-[state=active]:shadow-sm"
 					>
 						<TbNews />
 						<span>Blog</span>
 					</Link>
 				</TabsList>
 				<TabsContent value="aboutme">
-					<div className="flex flex-col justify-center items-center flex-grow h-full w-full px-3 lg:px-24 py-3">
+					<div className="flex flex-col justify-center items-center grow h-full w-full px-3 lg:px-24 py-3">
 						<Image
 							alt="avatar"
 							src="/avatar.png"
