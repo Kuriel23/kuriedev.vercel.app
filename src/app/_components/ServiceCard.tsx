@@ -13,12 +13,7 @@ export default function ServiceCard({
 }: ServiceCardProps) {
 	return (
 		<div className="bg-gray-800 rounded-xl flex justify-between items-center h-full gap-3 p-3 xl:px-10 xl:gap-10 max-xl:flex-col">
-			<Image
-				alt={title}
-				src={imgURL}
-				width={192}
-				height={192}
-			/>
+			<Image alt={title} src={imgURL} width={192} height={192} />
 			<div className="flex flex-col xl:items-start w-full items-center">
 				<h3 className="text-3xl text-principal text-center font-bold my-3">
 					{title}

@@ -47,8 +47,7 @@ export const projects = [
 		title: "Socunha",
 		description:
 			"A Socunha, é uma empresa familiar com mais de 40 anos de história, foi fundada por um casal visionário em Lisboa. Desde então, a Socunha tem se expandido e decidiu apostar em fazer um website com WordPress para demonstrarem o seu trabalho e a sua história. Com um design escolhido a dedo e com excelência para representar o que a Socunha é.",
-		image:
-			"https://i.imgur.com/8weV6Aq.png",
+		image: "https://i.imgur.com/8weV6Aq.png",
 		url: "https://socunha.com/",
 		type: "Website",
 		deprecated: false,
@@ -71,6 +70,17 @@ export const projects = [
 			"A InsideLight é uma empresa de arquitetos de iluminária que pretendia um website em WordPress junto com Elementor, assim permitindo o fácil controle para adicionar e alterar certas áreas. Este foi pedido para usar um tema, onde foram aplicadas diversas mudanças necessárias para o gosto do cliente.",
 		image: "https://i.imgur.com/9pMWv1u.png",
 		url: "https://insidelight.pt",
+		type: "Website",
+		deprecated: false,
+		tags: ["WordPress", "Elementor", "Yoast SEO", "Custom Post Type"],
+	},
+	{
+		title: "OPERG",
+		description:
+			"A OPERG é uma empresa de construção civil e obras públicas que pretendia inovar o seu site, tornar algo mais moderno, cativante e melhor que o seu antigo website. Agora usam tecnologias novas e uma melhor infraestrutura compatível para futuras mudanças sem nenhuma complicação. O design também foi adaptado a algo mais bruto, mas moderno, como uma espécie de tijolos na construção civil.",
+		image:
+			"https://i.ibb.co/hFBJJcJW/Screenshot-2025-06-16-at-15-13-09-OPERG-Constru-o-Civil-e-Obras-P-blicas-em-Santar-m.png",
+		url: "https://operg.pt",
 		type: "Website",
 		deprecated: false,
 		tags: ["WordPress", "Elementor", "Yoast SEO", "Custom Post Type"],
@@ -119,7 +129,7 @@ export const projects = [
 		url: "https://discord.gg/TnvvwUStHK",
 		image: "https://i.imgur.com/yxQoOmV.png",
 		type: "Bot",
-		deprecated: true,
+		deprecated: false,
 		githubURL: "https://github.com/Discord-Security/ds-the-reaper-bot",
 		tags: ["Discord.JS", "MongoDB", "API"],
 	},
