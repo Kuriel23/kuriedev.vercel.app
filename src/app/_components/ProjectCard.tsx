@@ -44,26 +44,20 @@ export default function ProjectCard({
 						>
 							{type}
 						</p>
-						{deprecated === true ? (
+						{deprecated && (
 							<p className="text-principal bg-rose-950 rounded-md px-2">
 								Fechado
 							</p>
-						) : (
-							<></>
 						)}
-						{url !== undefined ? (
+						{url && (
 							<Link href={url} target="_blank">
 								<TbExternalLink size={"24"} className="text-gray-400" />
 							</Link>
-						) : (
-							<></>
 						)}
-						{githubURL !== undefined ? (
+						{githubURL && (
 							<Link href={githubURL} target="_blank">
 								<TbBrandGithubFilled size={"24"} className="text-gray-400" />
 							</Link>
-						) : (
-							<></>
 						)}
 					</div>
 				</div>
