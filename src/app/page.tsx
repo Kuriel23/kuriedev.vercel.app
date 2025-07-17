@@ -1,11 +1,12 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
 import {
 	TbBrandBehance,
 	TbBrandDiscordFilled,
 	TbBrandGithub,
-	TbBrandInstagram,
 	TbBrandWhatsapp,
 	TbBriefcase,
 	TbDeviceLaptop,
@@ -14,14 +15,6 @@ import {
 	TbTool,
 	TbUser,
 } from "react-icons/tb";
-import ServiceCard from "./_components/ServiceCard";
-import TechCard from "./_components/TechCard";
-import SocialButton from "./_components/SocialButton";
-import { useState } from "react";
-import ProjectCard from "./_components/ProjectCard";
-import { projects } from "@/data/projects";
-import Image from "next/image";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
 	Select,
 	SelectContent,
@@ -29,6 +22,12 @@ import {
 	SelectTrigger,
 	SelectValue,
 } from "@/components/ui/select";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { projects } from "@/data/projects";
+import ProjectCard from "./_components/ProjectCard";
+import ServiceCard from "./_components/ServiceCard";
+import SocialButton from "./_components/SocialButton";
+import TechCard from "./_components/TechCard";
 
 export default function Home() {
 	const [value, setValue] = useState("Todos");
@@ -57,11 +56,6 @@ export default function Home() {
 			url: "https://github.com/Kuriel23",
 			title: "GitHub",
 			Icon: TbBrandGithub,
-		},
-		{
-			url: "https://www.instagram.com/kurieldev/",
-			title: "Instagram",
-			Icon: TbBrandInstagram,
 		},
 		{
 			url: "https://www.behance.net/bruno_ramos",

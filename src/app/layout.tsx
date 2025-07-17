@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Kulim_Park } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Header from "@/components/Header";
 
 const kulimPark = Kulim_Park({
 	weight: ["200", "400", "700"],

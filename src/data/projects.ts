@@ -3,21 +3,11 @@ export const projects = [
 		title: "Império Network",
 		description:
 			'Usando o Prismic como um "CMS" este é um protótipo que quis avançar e tornar real para o meu próprio site de notícias, sendo um site de notícias gaming com algumas análises e avisos de jogos grátis, ainda em constante evolução.',
-		image: "https://i.imgur.com/c2dCbR7.jpeg",
-		url: "https://imperionetwork.me",
+		image: "https://i.ibb.co/5W7rdGnF/Screenshot-2025-07-17-at-15-39-09-Imp-rio-Network.jpg",
+		url: "https://imperionetwork.fr",
 		type: "Website",
 		deprecated: false,
-		tags: ["Prismic", "NextJS", "React", "TailwindCSS", "API", "TypeScript"],
-	},
-	{
-		title: "Calculadora fácil de proporção de tela",
-		description:
-			"Um dos meus primeiros projetos que permanece inteiramente online até hoje, uma calculadora de aspect ratio feita apenas para fins de se eu poderia restaurar um site inteiro ou ainda estaria fraco nessa habilidade, além disso um sonho de um amigo ter uma calculadora sempre á mão para ocasiões sobre resoluções e aspect ratio.",
-		image: "https://i.imgur.com/Cry69an.png",
-		url: "https://aspect-ratio-calculadora.glitch.me",
-		type: "Website",
-		deprecated: false,
-		tags: ["HTML", "CSS", "JavaScript"],
+		tags: ["Prismic", "NextJS", "React", "TailwindCSS", "API", "TypeScript", "OpenAI"],
 	},
 	{
 		title: "Calculador de idade",
@@ -86,20 +76,19 @@ export const projects = [
 		tags: ["WordPress", "Elementor", "Yoast SEO", "Custom Post Type"],
 	},
 	{
-		title: "Monstro Colectivo",
+		title: "MathrowFansubs",
 		description:
-			"Desenvolvido com WordPress e Elementor. Agora, o mesmo conta com um sistema de internacionalização entre PT-PT ou EN-US, um design novo e vários novos sistemas de forma dinâmica, já que o website antigo não usava um CMS e era feito em SquareSpace.",
-		image: "https://i.imgur.com/HLZQU8N.jpeg",
-		url: "https://monstrocolectivo.com",
+			"Usando uma CMS que recentemente descobri e me interessei, decidi fazer um site para uma fansub de um amigo meu, com um design moderno e simples, foquei em fazer o que ele pediu e dar uma cara totalmente nova ao seu fansub.",
+		image: "https://i.ibb.co/sJwwXCp5/image-720p.jpg",
+		url: "https://mathrow-fansub.vercel.app/",
 		type: "Website",
 		deprecated: false,
 		tags: [
-			"WordPress",
-			"Elementor",
-			"Yoast SEO",
-			"WP Rocket",
-			"Ivory Search",
-			"Custom Post Type",
+			"PayloadCMS",
+			"NextJS",
+			"TailwindCSS",
+			"React",
+			"TypeScript"
 		],
 	},
 	{
@@ -131,7 +120,7 @@ export const projects = [
 		type: "Bot",
 		deprecated: false,
 		githubURL: "https://github.com/Discord-Security/ds-the-reaper-bot",
-		tags: ["Discord.JS", "MongoDB", "API"],
+		tags: ["Discord.JS", "TypeScript", "Prisma", "API"],
 	},
 	{
 		title: "KurielDev",
@@ -168,7 +157,6 @@ export const projects = [
 		description:
 			"Um simples bot de bingo que gerava milhares de cartelas em forma de imagem para os demasiados usuários que participaram do evento, os participantes tinham que colaborar a dizer quando ganhavam a cartela e assim o admininstrador poderia validar a sua cartela.",
 		image: "https://i.imgur.com/tDkboWO.png",
-		url: "https://discord.gg/gou",
 		type: "Bot",
 		deprecated: true,
 		tags: ["Discord.JS", "Prisma", "MongoDB", "Vercel/og"],
