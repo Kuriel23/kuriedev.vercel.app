@@ -78,7 +78,7 @@ export const projects = [
 	{
 		title: "MathrowFansubs",
 		description:
-			"Usando uma CMS que recentemente descobri e me interessei, decidi fazer um site para uma fansub de um amigo meu, com um design moderno e simples, foquei em fazer o que ele pediu e dar uma cara totalmente nova ao seu fansub.",
+			"Usando uma CMS que recentemente descobri e me interessei, decidi fazer um site para uma fansub de um amigo meu, com design moderno e simples, foquei em fazer o que ele pediu e dar uma cara totalmente nova ao seu fansub.",
 		image: "https://i.ibb.co/sJwwXCp5/image-720p.jpg",
 		url: "https://mathrow-fansub.vercel.app/",
 		type: "Website",
