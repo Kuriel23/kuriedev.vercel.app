@@ -142,23 +142,4 @@ export const projects = [
 		deprecated: true,
 		tags: ["NextJS", "React", "TailwindCSS", "JavaScript"],
 	},
-	{
-		title: "Portfólio do Locutor",
-		description:
-			"O Admininstrador do Bonfire, conhecido como Locutor, decidiu me pedir para lhe fazer um portfólio novo, ele precisava de um visual melhor e de algo que fosse mais responsivo e mais facilitado para colocar as informações. Este também foi realizado com TailwindCSS e NextJS.",
-		image: "https://i.ibb.co/PDB4GrY/image.png",
-		url: "https://locutor.work",
-		type: "Website",
-		deprecated: false,
-		tags: ["NextJS", "React", "TailwindCSS", "HeroUI", "TypeScript", "Webhook"],
-	},
-	{
-		title: "Bingo (Servidor do Goularte)",
-		description:
-			"Um simples bot de bingo que gerava milhares de cartelas em forma de imagem para os demasiados usuários que participaram do evento, os participantes tinham que colaborar a dizer quando ganhavam a cartela e assim o admininstrador poderia validar a sua cartela.",
-		image: "https://i.imgur.com/tDkboWO.png",
-		type: "Bot",
-		deprecated: true,
-		tags: ["Discord.JS", "Prisma", "MongoDB", "Vercel/og"],
-	},
 ];
